@@ -42,3 +42,7 @@ Command line: files, `--view 0-3`, `--scale 1-6`, `--finish 0-2`, `--tone`, `--s
 - `visuals/` Glass Skyline, Inkwhirl, Echo Tunnel.
 
 Analysis: 4096-point FFT, Hann window, 0 dB = full-scale sine. Views see the sound before the volume control.
+
+## License
+MIT, see `LICENSE`. The libraries in `third_party/` keep their own licenses:
+`third_party/raylib/LICENSE` and `third_party/miniaudio/LICENSE`.
